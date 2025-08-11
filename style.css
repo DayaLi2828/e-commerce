@@ -46,9 +46,10 @@ body {
 }
 
 .productos__lista {
-    display: grid;          /* Usa grid para organizar los productos */
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Columnas adaptables con mínimo 250px */
-    gap: 2rem;              /* Espacio entre filas y columnas */
+    display: flex;
+    flex-wrap: wrap;
+    gap:2rem;
+    justify-content: center;
 }
 
 .producto {
