@@ -23,10 +23,16 @@ body {
     font-weight: bold;      /* Texto en negrita para destacar */
 }
 
-.header__nav .header__link {
+.header__nav {
+    display: flex;
+    gap: 1rem;
+}
+
+.header__link {
     margin-left: 1rem;      /* Separación a la izquierda entre enlaces del menú */
     color: #fff;            /* Color blanco para los enlaces */
     text-decoration: none;  /* Sin subrayado en los enlaces */
+
 }
 
 .main {
@@ -54,9 +60,10 @@ body {
 }
 
 .producto__imagen {
-    width: 100%;            /* Imagen ocupa todo el ancho del contenedor */
+    width: 50%;            /* Imagen ocupa todo el ancho del contenedor */
     height: 200px;          /* Altura fija para uniformidad */
     object-fit: cover;      /* La imagen se recorta para llenar el área sin deformarse */
+    border-radius: 10px;
 }
 
 .producto__nombre {
